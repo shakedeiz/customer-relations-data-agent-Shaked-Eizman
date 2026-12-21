@@ -1,0 +1,6 @@
+venv/
+.env
+__pycache__/
+*.db
+# local agent memory (conversation data)
+agent_memory.sqlite*
